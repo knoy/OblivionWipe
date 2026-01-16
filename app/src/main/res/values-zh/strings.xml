@@ -37,7 +37,3 @@
     <string name="wipe_no_unlock_title">无解锁擦除</string>
     <string name="info_third_part">当设备在指定时间内未解锁会自动触发擦除操作。请设置充裕的时间，考虑到休假或将设备留在抽屉里不用等各种情况！</string>
 </resources>
-
-
-
-
