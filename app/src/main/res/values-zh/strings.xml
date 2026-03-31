@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Oblivion</string>
+    <string name="unable_to_show_id">无法显示您的密钥！</string>
+    <string name="id_copied">密钥已复制到剪贴板！</string>
+    <string name="first_warning">确定要擦除吗？</string>
+    <string name="cancel">取消</string>
+    <string name="proceed">继续</string>
+    <string name="your_id">远程擦除密钥</string>
+    <string name="wipe">擦除！</string>
+    <string name="qrcode">二维码</string>
+    <string name="select_language">选择语言</string>
+    <string name="device_admin">设备管理员</string>
+    <string name="notification_reader">通知侦听器</string>
+    <string name="info_first_part">当主屏幕上出现包含您密钥的通知时，本应用会擦除这台设备。\n\n这条通知可以来自任何消息应用。\n\n将您的密钥保存在可以发送消息到这台设备的设备上以远程擦除本设备。\n\n</string>
+    <string name="perms_required">必需权限</string>
+    <string name="info_second_part">快速设置中有手动擦除按钮。将这个磁贴添加到系统快速设置栏以在紧急状况下擦除本设备。\n\n轻按这个磁贴时\n\n1. 本应用会打开。\n\n2. 您会被要求确认。\n\n3. 确认擦除后，您必须滑动滑块才能执行擦除。执行这一步前，设备不会被擦除。\n\n您也可以：\n  - 将密钥显示为二维码，便于将其复制到不同设备上。\n</string>
+    <string name="how_it_works">如何工作</string>
+    <string name="panic_wipe_button">紧急擦除按钮</string>
+    <string name="remote_wipe">远程擦除</string>
+    <string name="share_id">分享密钥</string>
+    <string name="close">关闭</string>
+    <string name="next">下一步</string>
+    <string name="done_next">完成，单击 \'下一步\'</string>
+    <string name="one_week">1 周</string>
+    <string name="two_weeks">2 周</string>
+    <string name="one_month">1 个月</string>
+    <string name="two_months">2 个月</string>
+    <string name="three_months">3 个月</string>
+    <string-array name="wipe_time_options">
+            <item>@string/one_week</item>
+            <item>@string/two_weeks</item>
+            <item>@string/one_month</item>
+            <item>@string/two_months</item>
+            <item>@string/three_months</item>
+    </string-array>
+    <string name="wipe_time_no_unlock">设备持续处于锁定状态多久后进行擦除</string>
+    <string name="wipe_no_unlock_title">无解锁擦除</string>
+    <string name="info_third_part">当设备在指定时间内未解锁会自动触发擦除操作。请设置充裕的时间，考虑到休假或将设备留在抽屉里不用等各种情况！</string>
+</resources>
