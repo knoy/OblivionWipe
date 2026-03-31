@@ -1,6 +1,5 @@
 <resources>
     <string name="app_name">Oblivion</string>
-    <string name="unable_to_show_id">无法显示您的密钥！</string>
     <string name="id_copied">密钥已复制到剪贴板！</string>
     <string name="first_warning">确定要擦除吗？</string>
     <string name="cancel">取消</string>
